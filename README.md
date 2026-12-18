@@ -3,6 +3,12 @@
 A small offline-first CV / résumé home screen backed by a local SQLite database
 through [Drift](https://drift.simonbinder.eu/).
 
+## Screenshots
+
+| Header, about & experience | Skills & education | Education & projects |
+| --- | --- | --- |
+| ![Header, about and experience](screenshots/01-header-about.png) | ![Skills and education](screenshots/02-skills-education.png) | ![Education and projects](screenshots/03-education-projects.png) |
+
 ## Features
 
 - **Reactive résumé** — profile, summary, experience with bullet highlights,
